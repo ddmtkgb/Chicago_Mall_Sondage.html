@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Chicago Mall - Sondage Client</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5; /* Fond gris clair */
+      color: #000000;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 700px;
+      background: #ffffff;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    .logo {
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      color: #b30000;
+    }
+    .slogan {
+      text-align: center;
+      font-size: 14px;
+      color: #b30000;
+      margin-bottom: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #b30000;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 12px;
+    }
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      margin-bottom: 12px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+    }
+    button {
+      background-color: #b30000;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 16px;
+      padding: 12px;
+      transition: background 0.3s ease;
+    }
+    button:hover {
+      background-color: #800000;
+    }
+    small {
+      display: block;
+      margin-top: -8px;
+      margin-bottom: 10px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">CHICAGO MALL</div>
+    <div class="slogan">LE MADE IN USA A VOTRE PORTÉE</div>
+
+    <h1>Votre avis compte !</h1>
+    <p style="text-align:center;">Merci d’avoir visité notre showroom. Prenez quelques instants pour répondre à ce sondage afin que nous puissions améliorer nos services.</p>
+
+    <form action="https://formspree.io/f/xnngdlab" method="POST">
+      <label for="name">Nom :</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="phone">Numéro de téléphone :</label>
+      <input type="tel" id="phone" name="phone" placeholder="+225 XX XX XX XX" required>
+
+      <label for="email">Adresse e-mail :</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="visit_date">1. Date de votre visite :</label>
+      <input type="date" id="visit_date" name="visit_date" required>
+
+      <label for="source">2. Comment avez-vous entendu parler de CHICAGO MALL ?</label>
+      <select id="source" name="source" required>
+        <option value="">--Choisissez--</option>
+        <option value="bouche-à-oreille">Bouche-à-oreille</option>
+        <option value="réseaux sociaux">Réseaux sociaux</option>
+        <option value="publicité">Publicité / affiche</option>
+        <option value="autre">Autre</option>
+      </select>
+
+      <label for="welcome">3. Comment évaluez-vous l’accueil en boutique ?</label>
+      <select id="welcome" name="welcome" required>
+        <option value="excellent">Excellent</option>
+        <option value="bon">Bon</option>
+        <option value="moyen">Moyen</option>
+        <option value="à améliorer">À améliorer</option>
+      </select>
+
+      <label for="quality">4. La qualité et l’originalité des articles répondent-elles à vos attentes ?</label>
+      <select id="quality" name="quality" required>
+        <option value="oui">Oui, totalement</option>
+        <option value="partiellement">Partiellement</option>
+        <option value="non">Pas vraiment</option>
+      </select>
+
+      <label for="cleanliness">5. Êtes-vous satisfait(e) de la propreté et de la présentation du showroom ?</label>
+      <select id="cleanliness" name="cleanliness" required>
+        <option value="très satisfait">Très satisfait(e)</option>
+        <option value="satisfait">Satisfait(e)</option>
+        <option value="peu satisfait">Peu satisfait(e)</option>
+        <option value="pas du tout satisfait">Pas du tout satisfait(e)</option>
+      </select>
+
+      <label for="staff">6. Le personnel vous a-t-il conseillé de façon satisfaisante ?</label>
+      <select id="staff" name="staff" required>
+        <option value="pleinement">Oui, pleinement</option>
+        <option value="partiellement">Oui, partiellement</option>
+        <option value="non">Non</option>
+      </select>
+
+      <label for="satisfaction">7. Votre niveau de satisfaction global :</label>
+      <input type="range" id="satisfaction" name="satisfaction" min="1" max="5" step="1">
+      <small>1 = Très insatisfait, 5 = Très satisfait</small>
+
+      <label for="liked">8. Qu’avez-vous le plus apprécié lors de votre visite ?</label>
+      <textarea id="liked" name="liked" rows="3"></textarea>
+
+      <label for="improve">9. Que pourrions-nous améliorer pour rendre votre expérience encore meilleure ?</label>
+      <textarea id="improve" name="improve" rows="3"></textarea>
+
+      <label for="recommend">10. Recommanderiez-vous CHICAGO MALL à vos proches ?</label>
+      <select id="recommend" name="recommend" required>
+        <option value="oui">Oui</option>
+        <option value="non">Non</option>
+      </select>
+
+      <label for="newsletter">11. Souhaitez-vous recevoir nos offres spéciales par e-mail ?</label>
+      <select id="newsletter" name="newsletter" required>
+        <option value="oui">Oui</option>
+        <option value="non">Non</option>
+      </select>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+</body>
+</html>
